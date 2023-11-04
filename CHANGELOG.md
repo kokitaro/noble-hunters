@@ -4,3 +4,4 @@
 - 2023-10-09: fix royalty calculation
 - 2023-10-12: bump dependency versions
 - 2023-11-02: configure hardhat network
+- 2023-11-04: update README with setup instructions
