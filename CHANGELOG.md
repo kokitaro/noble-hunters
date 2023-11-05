@@ -5,3 +5,4 @@
 - 2023-10-12: bump dependency versions
 - 2023-11-02: configure hardhat network
 - 2023-11-04: update README with setup instructions
+- 2023-11-05: add whitelist merkle verification
