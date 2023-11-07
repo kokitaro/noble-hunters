@@ -7,3 +7,4 @@
 - 2023-11-04: update README with setup instructions
 - 2023-11-05: add whitelist merkle verification
 - 2023-11-06: add whitelist merkle verification
+- 2023-11-07: document deployment steps
