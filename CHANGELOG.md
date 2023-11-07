@@ -8,3 +8,4 @@
 - 2023-11-05: add whitelist merkle verification
 - 2023-11-06: add whitelist merkle verification
 - 2023-11-07: document deployment steps
+- 2023-11-07: add collection config
