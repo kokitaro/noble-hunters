@@ -10,3 +10,4 @@
 - 2023-11-07: document deployment steps
 - 2023-11-07: add collection config
 - 2023-11-07: add batch mint support
+- 2023-11-09: refactor contract for gas efficiency
