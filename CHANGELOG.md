@@ -11,3 +11,4 @@
 - 2023-11-07: add collection config
 - 2023-11-07: add batch mint support
 - 2023-11-09: refactor contract for gas efficiency
+- 2023-11-09: add initial project scaffold
