@@ -14,3 +14,4 @@
 - 2023-11-09: add initial project scaffold
 - 2023-11-09: reduce contract size
 - 2023-11-13: fix royalty calculation
+- 2023-11-13: add batch mint support
