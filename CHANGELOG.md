@@ -15,3 +15,4 @@
 - 2023-11-09: reduce contract size
 - 2023-11-13: fix royalty calculation
 - 2023-11-13: add batch mint support
+- 2023-11-14: add events for tracking
