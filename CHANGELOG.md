@@ -16,3 +16,4 @@
 - 2023-11-13: fix royalty calculation
 - 2023-11-13: add batch mint support
 - 2023-11-14: add events for tracking
+- 2023-11-18: add security notes
