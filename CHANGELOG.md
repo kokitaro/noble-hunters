@@ -17,3 +17,4 @@
 - 2023-11-13: add batch mint support
 - 2023-11-14: add events for tracking
 - 2023-11-18: add security notes
+- 2023-11-18: update license headers
