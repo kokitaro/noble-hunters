@@ -18,3 +18,4 @@
 - 2023-11-14: add events for tracking
 - 2023-11-18: add security notes
 - 2023-11-18: update license headers
+- 2023-11-23: refactor contract for gas efficiency
