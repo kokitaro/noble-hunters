@@ -23,3 +23,4 @@
 - 2023-12-04: configure hardhat network
 - 2023-12-07: style landing page
 - 2023-12-07: update contract compiler
+- 2023-12-07: add batch mint support
