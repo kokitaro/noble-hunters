@@ -21,3 +21,4 @@
 - 2023-11-23: refactor contract for gas efficiency
 - 2023-11-26: bump dependency versions
 - 2023-12-04: configure hardhat network
+- 2023-12-07: style landing page
