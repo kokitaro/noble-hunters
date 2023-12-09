@@ -25,3 +25,4 @@
 - 2023-12-07: update contract compiler
 - 2023-12-07: add batch mint support
 - 2023-12-09: add initial project scaffold
+- 2023-12-09: add security notes
