@@ -27,3 +27,4 @@
 - 2023-12-09: add initial project scaffold
 - 2023-12-09: add security notes
 - 2023-12-10: update license headers
+- 2023-12-29: fix royalty calculation
