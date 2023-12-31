@@ -29,3 +29,4 @@
 - 2023-12-10: update license headers
 - 2023-12-29: fix royalty calculation
 - 2023-12-31: fix nonce handling in mint
+- 2023-12-31: tweak gas limits in config
