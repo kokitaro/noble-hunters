@@ -33,3 +33,4 @@
 - 2023-12-31: fix royalty calculation
 - 2024-01-01: add tests for the allowlist
 - 2024-01-01: add opensea metadata fields
+- 2024-01-01: bump dependency versions
