@@ -32,3 +32,4 @@
 - 2023-12-31: tweak gas limits in config
 - 2023-12-31: fix royalty calculation
 - 2024-01-01: add tests for the allowlist
+- 2024-01-01: add opensea metadata fields
