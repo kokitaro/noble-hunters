@@ -34,3 +34,4 @@
 - 2024-01-01: add tests for the allowlist
 - 2024-01-01: add opensea metadata fields
 - 2024-01-01: bump dependency versions
+- 2024-01-04: update README with setup instructions
