@@ -37,3 +37,4 @@
 - 2024-01-04: update README with setup instructions
 - 2024-01-04: fix nonce handling in mint
 - 2024-01-05: wire up wallet connect
+- 2024-01-05: add .env.example
