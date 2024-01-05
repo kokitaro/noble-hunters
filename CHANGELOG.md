@@ -36,3 +36,4 @@
 - 2024-01-01: bump dependency versions
 - 2024-01-04: update README with setup instructions
 - 2024-01-04: fix nonce handling in mint
+- 2024-01-05: wire up wallet connect
