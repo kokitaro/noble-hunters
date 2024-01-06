@@ -38,3 +38,4 @@
 - 2024-01-04: fix nonce handling in mint
 - 2024-01-05: wire up wallet connect
 - 2024-01-05: add .env.example
+- 2024-01-06: improve error handling in deploy script
