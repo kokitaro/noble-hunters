@@ -40,3 +40,4 @@
 - 2024-01-05: add .env.example
 - 2024-01-06: improve error handling in deploy script
 - 2024-01-08: add initial project scaffold
+- 2024-01-11: fix royalty calculation
