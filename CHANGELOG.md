@@ -42,3 +42,4 @@
 - 2024-01-08: add initial project scaffold
 - 2024-01-11: fix royalty calculation
 - 2024-01-13: document deployment steps
+- 2024-01-13: add collection config
