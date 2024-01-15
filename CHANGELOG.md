@@ -46,3 +46,4 @@
 - 2024-01-14: tweak gas limits in config
 - 2024-01-15: add whitelist merkle verification
 - 2024-01-15: configure hardhat network
+- 2024-01-15: refactor contract for gas efficiency
