@@ -48,3 +48,4 @@
 - 2024-01-15: configure hardhat network
 - 2024-01-15: refactor contract for gas efficiency
 - 2024-01-16: wire up wallet connect
+- 2024-01-16: add tests for the allowlist
