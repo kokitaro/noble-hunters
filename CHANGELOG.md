@@ -47,3 +47,4 @@
 - 2024-01-15: add whitelist merkle verification
 - 2024-01-15: configure hardhat network
 - 2024-01-15: refactor contract for gas efficiency
+- 2024-01-16: wire up wallet connect
