@@ -49,3 +49,4 @@
 - 2024-01-15: refactor contract for gas efficiency
 - 2024-01-16: wire up wallet connect
 - 2024-01-16: add tests for the allowlist
+- 2024-01-17: reduce contract size
