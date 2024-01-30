@@ -52,3 +52,4 @@
 - 2024-01-17: reduce contract size
 - 2024-01-17: add metadata generation script
 - 2024-01-30: add tests for the allowlist
+- 2024-01-30: add batch mint support
