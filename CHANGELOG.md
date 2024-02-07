@@ -54,3 +54,4 @@
 - 2024-01-30: add tests for the allowlist
 - 2024-01-30: add batch mint support
 - 2024-02-02: configure hardhat network
+- 2024-02-07: add collection config
