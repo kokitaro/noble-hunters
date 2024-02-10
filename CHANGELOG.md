@@ -55,3 +55,4 @@
 - 2024-01-30: add batch mint support
 - 2024-02-02: configure hardhat network
 - 2024-02-07: add collection config
+- 2024-02-10: refactor contract for gas efficiency
