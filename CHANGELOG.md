@@ -57,3 +57,4 @@
 - 2024-02-07: add collection config
 - 2024-02-10: refactor contract for gas efficiency
 - 2024-02-11: add frontend skeleton
+- 2024-02-11: update license headers
