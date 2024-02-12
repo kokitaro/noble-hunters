@@ -59,3 +59,4 @@
 - 2024-02-11: add frontend skeleton
 - 2024-02-11: update license headers
 - 2024-02-12: refactor contract for gas efficiency
+- 2024-02-12: bump dependency versions
